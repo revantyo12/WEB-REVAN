@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+    url('https://images.albiononline.com/uploads/media/default/media/fd72f0f447.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(0,255,255,0.15);
+    filter: blur(120px);
+    border-radius: 50%;
+    animation: floating 6s infinite alternate;
+}
+
+@keyframes floating {
+    from {
+        transform: translateY(-20px);
+    }
+
+    to {
+        transform: translateY(20px);
+    }
+}
+
+.hero h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 72px;
+    z-index: 2;
+    background: linear-gradient(90deg, #00f7ff, #ff00c8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(0,255,255,0.5);
+}
+
+.hero p {
+    font-size: 22px;
+    max-width: 700px;
+    margin-top: 20px;
+    color: #ddd;
+    z-index: 2;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00f7ff, #8f00ff);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 0 25px rgba(0,255,255,0.5);
+    z-index: 2;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px rgba(255,0,255,0.8);
+}
+
+.content {
+    padding: 80px 60px;
+}
+
+.content h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: 'Orbitron', sans-serif;
+    color: cyan;
+}
+}
